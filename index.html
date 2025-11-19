@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/fira_code.min.css"
+   our Rust/WASM -->
+    <link data-trunk rel="rust" />
+
+    <title>Ratzilla</title>
+    <style>
+      html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #121212; /* your dark theme */
+      }
+      /* Make the canvas fill the viewport */
+      #canvas {
+        border: 1px solid #414868;
+        display: block;
+        margin: 20px 0;
+      }
+      pre {
+        font-family: "Fira Code", monospace;
+        font-size: 16px;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Add the canvas the Rust code is looking for -->
+    <canvas id="canvas"></canvas>
+
+    <!-- (optional) subscribe to trunk's app started event -->
+    <script type="module">
+      window.addEventListener("TrunkApplicationStarted", () => {
+        console.log("application initialized");
+      });
+    </script>
+  </body>
+</html>
